@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-suspicious-source"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "suspicious-source-compatible non-free-file finder (devscripts)"
+upstream = []
+
+[contract]
+provides = ["suspicious-source", "sigmaos-suspicious-source"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "none"
