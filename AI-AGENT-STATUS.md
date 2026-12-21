@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-suspicious-source
 - **Description:** suspicious-source-compatible non-free-file finder (devscripts)
-- **Implementation:** Rust crate — 2 source file(s), ~474 LOC
+- **Implementation:** Rust — 3 source file(s), ~573 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 0
-- **Last commit:** chore: add tools-sigmaos.sh interconnect script (fleet standard) (2026-12-21)
+- **Last commit:** docs: replace CONTRIBUTING stub with fleet-standard guide (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
