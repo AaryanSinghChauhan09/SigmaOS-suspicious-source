@@ -11,13 +11,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~474 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 0
-- **Last commit:** Port suspicious-source from devscripts to Rust (2026-12-20)
+- **Last commit:** docs: add missing LICENSE/CONTRIBUTING/SECURITY/CHANGELOG fleet-standard files (2026-12-20)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-suspicious-source.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 1
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** **MISSING** `tools-sigmaos.sh`
 - **Provides:** suspicious-source, sigmaos-suspicious-source
