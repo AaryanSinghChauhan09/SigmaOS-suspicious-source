@@ -8,3 +8,16 @@
 - **Provides:** `suspicious-source`, `sigmaos-suspicious-source`.
 - **Depends on:** system `file` (libmagic).
 - **Agent rules:** see AGENTS.md.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** none
+- **Test evidence:** cargo test
+- Declared next milestone: none
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
