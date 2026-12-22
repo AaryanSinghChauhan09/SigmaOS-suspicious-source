@@ -6,7 +6,7 @@ suspicious-source-compatible non-free-file finder (devscripts)
 
 SigmaOS-suspicious-source is a SigmaOS component. **Language:** rust · **Tier:** 3 · **Stability:** beta
 
-**Provides:** `suspicious-source` `sigmaos-suspicious-source`
+**Provides:** `suspicious-source`, `sigmaos-suspicious-source`
 
 **Depends on:** (none)
 
